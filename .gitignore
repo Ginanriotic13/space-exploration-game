@@ -1,0 +1,8 @@
+# Local build output (main.ts writes the handed-in copy here).
+out/
+
+# Editor and OS scratch files.
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
